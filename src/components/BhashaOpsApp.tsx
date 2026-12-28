@@ -108,7 +108,7 @@ export function BhashaOpsApp({ initialData }: { initialData: HealthPayload }) {
                 </span>
               </div>
               <p className="hidden text-[11px] text-slate-500 md:block">
-                Vernacular Voice Ops & Policy Guardrails
+                Quick-Commerce Voice Ops
               </p>
             </div>
           </div>
